@@ -1,0 +1,128 @@
+%-------------------------
+% Resume - Minho Kwon
+% Compile with: pdflatex Resume_Minho_Kwon.tex
+% Accent green from original Google Docs resume: #45818E
+% ATS notes: ASCII hyphens/bullets, no icons, no | in locations,
+% job titles avoid comma before co-op (use parentheses).
+%-------------------------
+
+\documentclass[11pt,letterpaper]{article}
+
+\usepackage[margin=0.45in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{tikz}
+
+% Brand colors from original PDF
+\definecolor{accent}{RGB}{69,129,142}      % teal-green #45818E
+\definecolor{ink}{RGB}{45,45,45}          % body text
+\definecolor{muted}{RGB}{102,102,102}     % secondary text
+
+\hypersetup{
+  colorlinks=true,
+  urlcolor=accent,
+  linkcolor=accent
+}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\renewcommand{\baselinestretch}{1.03}
+
+% Section: uppercase teal + thin accent rule
+\titleformat{\section}
+  {\normalsize\bfseries\color{accent}}
+  {}
+  {0em}
+  {\MakeUppercase}
+  [{\color{accent}\titlerule[1.1pt]}\vspace{2pt}]
+\titlespacing{\section}{0pt}{10pt}{5pt}
+
+% ASCII hyphen bullets - Workday drops fancy bullet glyphs
+\setlist[itemize]{
+  leftmargin=1.2em,
+  itemsep=2.5pt,
+  parsep=0pt,
+  topsep=2.5pt,
+  label={\color{accent}-}
+}
+
+% Job header: Company, City, ST  (comma, not pipe - ATS location parsers)
+\newcommand{\role}[3]{%
+  \vspace{2pt}%
+  {\bfseries\color{ink}#1}\hfill{\color{muted}\small #3}\\[0.5pt]
+  {\color{accent}#2}%
+}
+
+\begin{document}
+
+%----------HEADER----------
+\begin{tikzpicture}[remember picture, overlay]
+  \fill[accent] (current page.north west) rectangle ([yshift=-6pt]current page.north east);
+\end{tikzpicture}
+
+\vspace{-8pt}
+{\fontsize{24}{28}\selectfont\bfseries\color{ink} Minho Kwon}\\[4pt]
+{\color{muted}\small
+  647-458-0735
+  \hspace{8pt}|\hspace{8pt}
+  \href{mailto:minhok3@gmail.com}{minhok3@gmail.com}
+  \hspace{8pt}|\hspace{8pt}
+  \href{https://www.minhokwon.com}{www.minhokwon.com}
+}
+
+%----------PROFILE----------
+\section{Profile}
+{\color{ink}Frontend-leaning software engineer with 5+ years in fintech. Builds Angular/React platforms, design systems, and CI/CD for large-scale banking apps; comfortable owning Node services and cloud migrations end to end.}
+
+%----------EDUCATION----------
+\section{Education}
+{\bfseries\color{ink}Bachelor of Applied Science}, University of Toronto
+\hfill{\color{muted}\small Sep 2016 - June 2021}\\[0.5pt]
+{\color{ink}Major in Engineering Science (Mathematics, Statistics and Finance)}\\
+{\color{ink}Minor in Machine Learning}
+
+%----------CERTIFICATIONS----------
+\section{Certifications}
+{\color{ink}AWS Certified Developer Associate (DVA-C02)}
+
+%----------SKILLS----------
+\section{Skills}
+{\color{ink}
+\textbf{\color{accent}Frontend:} TypeScript, React, Angular, Next.js, Redux, NgRx, HTML, CSS, SCSS\\[2pt]
+\textbf{\color{accent}Backend:} Node.js, Express.js, Django, Python\\[2pt]
+\textbf{\color{accent}Design Systems:} Figma, Zeroheight, Storybook\\[2pt]
+\textbf{\color{accent}Cloud \& Quality:} AWS, Azure DevOps, CI/CD, SonarQube, Agile
+}
+
+%----------EXPERIENCE----------
+\section{Experience}
+
+\role{Software Engineer}{Bank of Montreal, Toronto, ON}{06/2022 - Present}
+\begin{itemize}
+  \item {\color{ink}Owned Angular/NgRx apps for payments, alerts, preferences, and credit card transfer used across 900+ branches and about 200,000 customers, partnering with product and backend teams}
+  \item {\color{ink}Led First Home Savings Account UI rollout (alerts, forms, investment details) into all branch apps, serving 7,000+ advisors and 120,000+ customers}
+  \item {\color{ink}Built Azure CI/CD for 12+ Angular and React apps with DevOps, raising average SonarQube unit-test coverage from 45\% to 80\% in the process}
+  \item {\color{ink}Led the migration of frontend apps from on-prem to AWS and shipped supporting microservices for the new cloud topology}
+\end{itemize}
+
+\vspace{4pt}
+\role{Frontend Developer}{Adaptive Financial Consulting, Montreal, QC}{05/2021 - 04/2022}
+\begin{itemize}
+  \item {\color{ink}Built React/Redux trading tools for Collateral Management and Trade Settlement used by BNY Mellon Capital Markets}
+  \item {\color{ink}Grew the shared design system by 50+ components, documented in Zeroheight/Storybook, and published the library to Artifactory for reuse across teams}
+\end{itemize}
+
+\vspace{4pt}
+\role{Global Equity Trading Developer (Co-op)}{Scotiabank, Toronto, ON}{09/2019 - 08/2020}
+\begin{itemize}
+  \item {\color{ink}Shipped a real-time Angular news commentary app so Capital Markets traders could share and discuss market articles in one place}
+  \item {\color{ink}Optimized an LSTM block-trade model in PyTorch and integrated it into the team's trader assistance platform}
+\end{itemize}
+
+\end{document}

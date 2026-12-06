@@ -1,0 +1,41 @@
+Minho Kwon
+647-458-0735 | minhok3@gmail.com | www.minhokwon.com
+
+PROFILE
+Frontend-leaning software engineer with 5+ years in fintech. Builds Angular/React platforms, design systems, and CI/CD for large-scale banking apps; comfortable owning Node services and cloud migrations end to end.
+
+EDUCATION
+Bachelor of Applied Science, University of Toronto | Sep 2016 - June 2021
+Major in Engineering Science (Mathematics, Statistics and Finance)
+Minor in Machine Learning
+
+CERTIFICATIONS
+AWS Certified Developer Associate (DVA-C02)
+
+SKILLS
+Frontend: TypeScript, React, Angular, Next.js, Redux, NgRx, HTML, CSS, SCSS
+Backend: Node.js, Express.js, Django, Python
+Design Systems: Figma, Zeroheight, Storybook
+Cloud & Quality: AWS, Azure DevOps, CI/CD, SonarQube, Agile
+
+EXPERIENCE
+
+Software Engineer
+Bank of Montreal, Toronto, ON
+06/2022 - Present
+- Owned Angular/NgRx apps for payments, alerts, preferences, and credit card transfer used across 900+ branches and about 200,000 customers, partnering with product and backend teams
+- Led First Home Savings Account UI rollout (alerts, forms, investment details) into all branch apps, serving 7,000+ advisors and 120,000+ customers
+- Built Azure CI/CD for 12+ Angular and React apps with DevOps, raising average SonarQube unit-test coverage from 45% to 80% in the process
+- Led the migration of frontend apps from on-prem to AWS and shipped supporting microservices for the new cloud topology
+
+Frontend Developer
+Adaptive Financial Consulting, Montreal, QC
+05/2021 - 04/2022
+- Built React/Redux trading tools for Collateral Management and Trade Settlement used by BNY Mellon Capital Markets
+- Grew the shared design system by 50+ components, documented in Zeroheight/Storybook, and published the library to Artifactory for reuse across teams
+
+Global Equity Trading Developer (Co-op)
+Scotiabank, Toronto, ON
+09/2019 - 08/2020
+- Shipped a real-time Angular news commentary app so Capital Markets traders could share and discuss market articles in one place
+- Optimized an LSTM block-trade model in PyTorch and integrated it into the team's trader assistance platform
